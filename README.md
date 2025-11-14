@@ -67,7 +67,7 @@ If everything is working you will see `service-topic` in the list.
 1. Start a console consumer to read from the beginning of `service-topic`:
 
 ```bash
-kafka-console-consumer --topic service-topic \
+$ kafka-console-consumer --topic service-topic \
   --bootstrap-server localhost:9092 \
   --from-beginning
 ```
@@ -77,7 +77,7 @@ You will see every message that was ever written to that topic, including the sa
 1. In another terminal start a console producer for the same topic:
 
 ```bash
-kafka-console-producer --topic service-topic --bootstrap-server localhost:9092
+$ kafka-console-producer --topic service-topic --bootstrap-server localhost:9092
 ```
 
 Type any line and press Enter to send it. The consumer window should show the same lines almost instantly.
@@ -100,6 +100,6 @@ That’s all you need for a quick smoke test. Build real apps by hooking your co
 
 ## References
 
+- [Apache Kafka documentation](https://kafka.apache.org/documentation/)
+- [Kafka Streams documentation](https://kafka.apache.org/documentation/streams/)
 - [Apache Kafka architecture basics](https://kafka.apache.org/documentation/#introduction)
-- [Confluent Kafka fundamentals](https://developer.confluent.io/get-started/kafka/)
-- [Kafka: a Distributed Messaging System for Log Processing (Jay Kreps et al.)](https://kafka.apache.org/08/documentation/kafka.pdf)
